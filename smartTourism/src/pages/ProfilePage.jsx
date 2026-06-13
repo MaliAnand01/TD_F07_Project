@@ -9,7 +9,7 @@ const stats_config = [
 ];
 
 export default function ProfilePage() {
-  const { wishlist, itinerary, budget, budgetTotal } = useTrip();
+  const { wishlist, itinerary, budget, budgetTotal, clearAllData } = useTrip();
 
   const statValues = {
     wishlist: wishlist.length,
@@ -20,10 +20,7 @@ export default function ProfilePage() {
 
   const handleClearAll = () => {
     if (window.confirm('This will clear all your saved data (wishlist, itinerary, budget). Are you sure?')) {
-      localStorage.removeItem('st_wishlist');
-      localStorage.removeItem('st_itinerary');
-      localStorage.removeItem('st_budget');
-      window.location.reload();
+      clearAllData();
     }
   };
 

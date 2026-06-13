@@ -44,12 +44,19 @@ export function TripProvider({ children }) {
   
   const budgetTotal = budget.items.reduce((s, i) => s + Number(i.amount), 0);
 
+  const clearAllData = () => {
+    setWishlist([]);
+    setItinerary([]);
+    setBudget({ limit: 0, items: [] });
+  };
+
   return (
     <TripContext.Provider value={{
       wishlist, itinerary, budget, budgetTotal,
       addToWishlist, removeFromWishlist, isInWishlist,
       addDay, removeDay, clearItinerary,
       setBudgetLimit, addBudgetItem, removeBudgetItem,
+      clearAllData,
     }}>
       {children}
     </TripContext.Provider>
