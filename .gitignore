@@ -1,0 +1,44 @@
+# WanderSync Git Ignores
+
+# Presentation and Case Study files
+caseStudy.md
+project_presentation.md
+
+# Node / Vite build artifacts
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Sub-directory specific ignores (if tracking from root)
+smartTourism/node_modules/
+smartTourism/dist/
+smartTourism/dist-ssr/
+smartTourism/.env
+smartTourism/.env.local
+smartTourism/*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor and OS settings
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
